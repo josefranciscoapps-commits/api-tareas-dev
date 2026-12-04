@@ -1,0 +1,23 @@
+{
+  "name": "api-tareas",
+  "version": "1.0.0",
+  "description": "API REST de tareas con Node.js, Express, MongoDB, JWT y roles (proyecto final del curso Node.js + MongoDB)",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "seed:admin": "node scripts/seed-admin.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.9.0",
+    "zod": "^3.24.1"
+  }
+}
